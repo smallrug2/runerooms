@@ -11,8 +11,22 @@ An original social room-building game in development by **smallrug2** — build 
 | `index.html`, `styles.css`, `app.js` | Project website (GitHub Pages ready) |
 | `game/` | Rust workspace: shared protocol, multiplayer server, game client |
 | `docs/DESIGN.md` | Design doc and roadmap |
+| `docs/BUILDING.md` | How to download/build for Windows, macOS, Linux |
+| `.github/workflows/build.yml` | Automatic Windows/macOS/Linux builds |
 
 ## Run the prototype
+
+### Download (Windows / macOS / Linux)
+
+Prebuilt binaries for all three platforms are built automatically on every push:
+
+- **Windows:** `runerooms-windows` artifact — `runerooms-client.exe` + `runerooms-server.exe`
+- **macOS:** `runerooms-macos` artifact
+- **Linux:** `runerooms-linux` artifact
+
+Get them from the [Actions tab](https://github.com/smallrug2/runerooms/actions) (latest "Build RuneRooms" run) or from [Releases](https://github.com/smallrug2/runerooms/releases). Full details: [docs/BUILDING.md](docs/BUILDING.md).
+
+### Build from source
 
 You need Rust: <https://rustup.rs>
 
