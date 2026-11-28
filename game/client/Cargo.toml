@@ -1,0 +1,12 @@
+[package]
+name = "runerooms-client"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+runerooms-shared = { path = "../shared" }
+macroquad.workspace = true
+serde.workspace = true
+serde_json.workspace = true

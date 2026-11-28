@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RuneRooms — build and play rooms together</title>
+<meta name="description" content="RuneRooms is an original social room-building game in development by smallrug2. Build rooms, hang out with friends, play together.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-row">
+    <div class="brand"><span class="brand-mark">ᚱ</span> RuneRooms</div>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#status">Status</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#play">Play the prototype</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">Original social room-building game · in development</p>
+      <h1>Build a room.<br>Invite your people.<br>Play together.</h1>
+      <p class="lede">RuneRooms is a new, original game about hanging out in player-built rooms — part social space, part sandbox, part game night. Made in Rust by smallrug2.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#play">Run the prototype</a>
+        <a class="btn" href="#roadmap">See the roadmap</a>
+      </div>
+      <p class="fineprint">RuneRooms is an independent original project. It is not affiliated with Rec Room Inc., Snap Inc., or any other game studio, and uses no assets, code, or branding from any other game.</p>
+    </div>
+  </section>
+
+  <section id="features" class="section">
+    <div class="wrap">
+      <h2>What we're building</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Social hub</h3>
+          <p>A shared lobby where players meet, chat, and jump into rooms together — screen mode first, VR later.</p>
+        </article>
+        <article class="card">
+          <h3>Player-built rooms</h3>
+          <p>Build your own spaces with simple in-game tools, then open them to friends or the public.</p>
+        </article>
+        <article class="card">
+          <h3>Avatars &amp; identity</h3>
+          <p>Your own avatar, profile, and friend list that follow you from room to room.</p>
+        </article>
+        <article class="card">
+          <h3>Games inside the game</h3>
+          <p>Quests, mini-games, and hangout spaces built by players, for players.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="status" class="section alt">
+    <div class="wrap">
+      <h2>Current status</h2>
+      <ul class="status-list">
+        <li><span class="pill done">Working</span> Rust multiplayer server — join, move, chat</li>
+        <li><span class="pill done">Working</span> Rust client prototype — 3D room, WASD movement</li>
+        <li><span class="pill done">Working</span> This website</li>
+        <li><span class="pill next">Next</span> Accounts &amp; profiles</li>
+        <li><span class="pill next">Next</span> Room builder tools</li>
+        <li><span class="pill later">Later</span> VR (OpenXR), quests, public room browser</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="play" class="section">
+    <div class="wrap">
+      <h2>Play the prototype</h2>
+      <p>The prototype is a Rust workspace in the <code>game/</code> folder of this repo. You need Rust installed (<a href="https://rustup.rs">rustup.rs</a>).</p>
+      <pre class="code"># terminal 1 — start the server
+cd game
+cargo run -p runerooms-server
+
+# terminal 2 — start the client
+cargo run -p runerooms-client</pre>
+      <p>Move with <strong>W A S D</strong>, look with the mouse, press <strong>Enter</strong> to chat. Open a second client to see multiplayer.</p>
+    </div>
+  </section>
+
+  <section id="roadmap" class="section alt">
+    <div class="wrap">
+      <h2>Roadmap</h2>
+      <ol class="roadmap">
+        <li><strong>MVP (now):</strong> hub room, movement, chat, multiplayer sync</li>
+        <li><strong>Accounts:</strong> profiles, friends, saved avatar</li>
+        <li><strong>Builder:</strong> place blocks/props, save and publish rooms</li>
+        <li><strong>Rooms browser:</strong> discover and join public rooms</li>
+        <li><strong>VR:</strong> OpenXR support for Quest / PCVR</li>
+        <li><strong>Games:</strong> quests and player-made mini-games</li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>RuneRooms by smallrug2 · Built with Rust · <span id="year"></span></p>
+    <p class="fineprint">Independent original project. Not affiliated with Rec Room Inc. or Snap Inc.</p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
